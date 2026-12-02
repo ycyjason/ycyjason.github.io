@@ -82,17 +82,32 @@
           {
             "id": "blk-8eaa6d27",
             "type": "heading",
-            "text": "Uncovering the real problems"
+            "text": "Facilitating Workshops for Customer Discovery and Co-design"
           },
           {
             "id": "blk-1fad085e",
             "type": "paragraph",
-            "text": "I designed two customer workshops to understand how aged-care professionals managed their day-to-day work, where they experienced friction and what support they needed."
+            "text": "I designed two customer workshops to understand how aged-care professionals managed their day-to-day work, where they experienced friction and what support they needed. The goal was to map our initial platform capabilities against their actual pain points, then prioritise the opportunities that could deliver the most value and justify further development investment."
           },
           {
             "id": "blk-9118da75",
             "type": "paragraph",
-            "text": "I explored their existing workflows before introducing the team's proposed capabilities, so their feedback wasn't influenced by our assumptions. I then used prioritisation exercises and storyboards to identify the most valuable opportunities and understand how potential solutions would fit into their work."
+            "text": "In the first workshop, I started by exploring participants' existing workflows and the challenges they encountered before introducing a capability prioritisation activity to wrap up the session. This allowed them to reflect on their actual pain points first, then consider which new capabilities would genuinely address their needs, rather than simply reacting to ideas proposed by our team."
+          },
+          {
+            "id": "blk-5e3c63c1",
+            "type": "paragraph",
+            "text": "The second workshop took a more co-design approach through storyboarding activities. I guided participants to conceptualise potential solutions and visualise how their existing, often complex workflows could be simplified. The storyboards also helped me understand their mental models, expectations and the information they considered most important when carrying out their work."
+          },
+          {
+            "id": "blk-9f27999f",
+            "type": "heading",
+            "text": "Three Recurring Challenges Emerged"
+          },
+          {
+            "id": "blk-c97f0cd4",
+            "type": "paragraph",
+            "text": "Across both workshops, three common challenges clearly emerged from recurring feedback shared by participants about their existing workflows and day-to-day experiences."
           },
           {
             "id": "blk-e4c12e65",
@@ -101,19 +116,71 @@
             "caption": ""
           },
           {
+            "id": "blk-b6306558",
+            "type": "table",
+            "items": [
+              {
+                "id": "row-bb6a8fa5",
+                "label": "Fragmented Information",
+                "text": "Participants reported frequently switching between different systems and communication channels to retrieve patient information. \n\nSome also highlighted that records were still maintained on paper, creating fragmented information across their workflows."
+              },
+              {
+                "id": "row-a15717f8",
+                "label": "Inefficient Task Coordination",
+                "text": "Participants described relying heavily on emails and messages to manage handovers. \n\nThey highlighted difficulties tracking task ownership and progress, which could result in duplicated or missed tasks and introduce clinical safety concerns."
+              },
+              {
+                "id": "row-4e82d979",
+                "label": "Complex Virtual Consultation Coordination",
+                "text": "Participants expressed frustration with coordinating virtual consultations, particularly when multiple stakeholders needed to join the same session. \n\nThey highlighted the difficulty of bringing clinicians, care managers and patients together through existing workflows."
+              }
+            ]
+          },
+          {
             "id": "blk-e1ba3776",
             "type": "heading",
-            "text": "Turning insights into product priorities"
+            "text": "Translating Customer Insights into Product Priorities"
           },
           {
             "id": "blk-5db754fe",
             "type": "paragraph",
-            "text": "I synthesised the workshop findings and played them back to the team to establish a shared understanding of customer needs."
+            "text": "I synthesised these findings and played them back to the team to establish a shared understanding of customer needs."
           },
           {
             "id": "blk-47aed27f",
             "type": "paragraph",
-            "text": "Working with product, clinical and engineering stakeholders, I evaluated the opportunities against customer value, technical feasibility and implementation complexity. This helped us move beyond a long list of ideas and agree on three priorities for the initial product scope: multi-party video consultations, clinical notes and task management."
+            "text": "Given the time constraints and the need to focus development efforts, the team and I established 3 key criteria to evaluate each opportunity: customer value, technical feasibility and implementation complexity. These criteria helped us balance what customers needed with what was realistically achievable and worth investing in for the platform."
+          },
+          {
+            "id": "blk-227f86ae",
+            "type": "paragraph",
+            "text": "Thus, we narrowed down the initial 20+ capability ideas to 3 core capabilities that met our prioritisation criteria and defined the focus for the initial product scope:"
+          },
+          {
+            "id": "blk-bb2f96e2",
+            "type": "table",
+            "items": [
+              {
+                "id": "row-db12e5c3",
+                "label": "Clinical Notes Integration",
+                "text": "Challenge - Clinical information was fragmented across different systems and paper records. Clinicians struggled to access a complete and up-to-date view of patient information.\n\nSolution - Introduce centralised clinical notes within the platform. This gives care teams a shared place to document, access and review patient information."
+              },
+              {
+                "id": "row-9a7d1bd7",
+                "label": "Task Management System",
+                "text": "Challenge - Task handovers relied heavily on emails and messages. Task ownership and progress were difficult to track, increasing the risk of duplicated or missed tasks.\n\nSolution - Introduce task management within the platform. This provides a centralised view of task assignments, ownership and progress across care teams."
+              },
+              {
+                "id": "row-e56ad212",
+                "label": "Multi-party Video Consultations",
+                "text": "Challenge - Coordinating virtual consultations was difficult when multiple stakeholders, including allied health professionals, nurses, patients and family members, needed to join from different locations.\n\nSolution - Introduce multi-party video consultations within the platform. This enables all relevant participants to join the same session and collaborate on patient care."
+              }
+            ]
+          },
+          {
+            "id": "blk-b0894339",
+            "type": "heading",
+            "text": "Design and deliver implementation-ready solutions"
           },
           {
             "id": "blk-68065f0f",
@@ -122,19 +189,19 @@
             "caption": ""
           },
           {
-            "id": "blk-b0894339",
-            "type": "heading",
-            "text": "Design and deliver implementation-ready solutions"
-          },
-          {
             "id": "blk-b738fa47",
             "type": "paragraph",
-            "text": "I translated the agreed capabilities into user flows and interface designs, working through interaction logic and different design options with stakeholders."
+            "text": "I translated the three agreed capabilities into end-to-end user flows and interface designs. My key design decisions focused on simplifying complex workflows, improving information clarity and reducing the cognitive effort required for users to understand and complete their tasks."
+          },
+          {
+            "id": "blk-44cf7d63",
+            "type": "paragraph",
+            "text": "Clinical safety and edge-case handling were also central to the design process. I used AI-assisted exploration to challenge assumptions and compare alternative design approaches. I then built coded prototypes to communicate complex interactions and help stakeholders align on design decisions."
           },
           {
             "id": "blk-b35e2d41",
             "type": "paragraph",
-            "text": "I considered edge cases and clinical safety throughout the process, using AI-assisted exploration to challenge assumptions and coded prototypes to communicate complex interactions. I also validated the end-to-end designs with customers before preparing annotated Figma specifications for engineering handover."
+            "text": "To complete the design delivery, I validated the end-to-end workflows with customers to confirm they met user expectations and addressed their needs. I then prepared annotated Figma specifications covering interaction logic, edge cases and implementation requirements, ready for engineering handover."
           }
         ]
       },
