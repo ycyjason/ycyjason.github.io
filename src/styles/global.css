@@ -698,6 +698,14 @@
     margin-top: 16px;
   }
 
+  :is(.block, .exp-desc) p + h3.eyebrow {
+    margin-top: 56px;
+  }
+
+  :is(.block, .exp-desc) dl.spec-table + h3.eyebrow {
+    margin-top: 56px;
+  } 
+
   /* 6px is only for subheading -> first line; after a block-level element the
      paragraph sits on the same 24px rhythm as the element itself */
   .block :is(.figure, .code-block, .metrics, .spec-table) + :is(p, ul) {
