@@ -291,7 +291,7 @@
     from {
       opacity: 0;
       filter: blur(8px);
-      transform: translateY(16px);
+      transform: translateY(64px);
     }
   }
 
