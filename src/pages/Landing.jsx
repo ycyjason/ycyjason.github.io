@@ -6,6 +6,7 @@ import WorksGrid from '../components/sections/WorksGrid'
 import ToolsGrid from '../components/sections/ToolsGrid'
 import ExperienceList from '../components/sections/ExperienceList'
 import ScrollToTop from '../components/ui/ScrollToTop'
+import Snowfall from '../components/ui/Snowfall'
 
 export default function Landing() {
   const { hash } = useLocation()
@@ -28,6 +29,7 @@ export default function Landing() {
         <ExperienceList />
       </Shell>
       <ScrollToTop />
+      <Snowfall />
     </>
   )
 }
