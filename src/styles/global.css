@@ -330,11 +330,7 @@
     border: 1px solid var(--color-border);
     border-radius: var(--radius-xl);
     overflow: hidden;
-<<<<<<< HEAD
     transition: border-color 0.3s var(--ease-out-quint), background 0.3s var(--ease-out-quint);
-=======
-    transition: border-color 0.5s var(--ease-out-quint), background 0.5s var(--ease-out-quint);
->>>>>>> 446665a4bf33bc775e15d75dbd9212c31cf95d37
   }
 
   .panel:focus-visible {
