@@ -3,8 +3,8 @@
 // from the toggle. Reduced motion, or no View Transitions support, swaps
 // immediately.
 
-const CELL = 16
-const DURATION = 760
+const CELL = 24
+const DURATION = 500
 
 let active = false
 
@@ -90,7 +90,7 @@ function createMask(origin) {
   for (let row = 0; row < rows; row++) {
     for (let col = 0; col < cols; col++) {
       const dist = Math.hypot(col + 0.5 - originCol, row + 0.5 - originRow)
-      cells.push({ col, row, key: dist + Math.random() * 2.4 })
+      cells.push({ col, row, key: dist + Math.random() * 24.4 })
     }
   }
   cells.sort((a, b) => a.key - b.key)
