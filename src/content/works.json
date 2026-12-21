@@ -7,13 +7,13 @@
     "date": "2025-2026",
     "summary": "",
     "tags": [],
-    "cover": "media/works/vhp/vhp-hero-1795647417331.webp",
+    "cover": "media/works/vhp/vhp-hero-1795647557657.webp",
     "meta": [
       "Product Designer",
       "Telehealth",
       "End-to-end Design"
     ],
-    "lead": "Telstra Health aimed to expand its Virtual Health Platform into the aged-care market, but needed a clearer understanding of frontline professionals’ needs to ensure the product addressed real challenges. As the Product Designer, I led customer discovery, validated proposed ideas with aged-care professionals, and worked with product, clinical and engineering teams to prioritise and design three key capabilities: multi-party video consultations, clinical notes and task management. The resulting designs helped shape the platform for aged-care workflows and supported Telstra Health in securing customer deals.",
+    "lead": "Telstra Health wanted to expand its Virtual Health Platform (VHP) into the aged-care market. However, the team had identified more than 20 potential capabilities without first validating them with frontline professionals.\n\nAs the Product Designer, I led customer discovery, facilitated co-design workshops, and worked with product, clinical and engineering teams to identify the most valuable opportunities. I then designed three core capabilities: multi-party video consultations, clinical notes integration and task management.\n\nThe resulting designs were validated by customers, helping Telstra Health secure deals with aged-care providers. The capabilities have since launched on the platform, benefiting more than 1,200 healthcare providers.",
     "linkUrl": "https://www.telstrahealth.com/products/virtual-health-platform/",
     "linkLabel": "Learn about VHP",
     "sections": [
@@ -36,44 +36,28 @@
       },
       {
         "id": "sec-8eb53192",
-        "label": "Where It Started",
+        "label": "The challenge",
         "blocks": [
+          {
+            "id": "blk-4f9d9319",
+            "type": "code",
+            "text": "Product ideas were never lacking, but the team lacked clarity on real customer problems and which technology could best address them."
+          },
           {
             "id": "blk-63651184",
             "type": "paragraph",
-            "text": "Telstra Health's leadership recognised growing demand in the aged-care market, where providers were facing increasing pressure to coordinate care across residential and community settings. This presented an opportunity to position Virtual Health Platform (VHP) more strongly in the market and expand its adoption among aged-care providers."
+            "text": "The team had identified more than 20 potential capabilities through market research, but hadn't yet spoken to aged-care professionals to understand their actual challenges. Without these insights, it was difficult to determine which opportunities were worth pursuing."
           },
           {
             "id": "blk-0d3a5ac8",
             "type": "paragraph",
-            "text": "When I joined the project, the Product Manager and team had already developed an initial product vision informed by market research and competitor analysis. More than 20 potential capabilities had been identified as opportunities for the platform."
-          },
-          {
-            "id": "blk-2fb1c09e",
-            "type": "paragraph",
-            "text": "However, they hadn't yet spoken directly with frontline professionals. They didn't know how they managed their day-to-day responsibilities, where their biggest challenges were or which proposed capabilities would deliver the most value."
-          },
-          {
-            "id": "blk-570f6428",
-            "type": "paragraph",
-            "text": "The team had a clear market opportunity and plenty of ideas, but needed a better understanding of customer needs to determine the right product direction."
-          }
-        ]
-      },
-      {
-        "id": "sec-138dda6b",
-        "label": "Why I Was Brought In",
-        "blocks": [
-          {
-            "id": "blk-9a28234c",
-            "type": "paragraph",
-            "text": "I was brought in to help shape the design strategy for VHP's expansion into aged care. With an initial product vision already in place, my role was to bring customer perspectives into the process, validate the proposed ideas against real-world workflows and identify the capabilities that would deliver the most value.\n\nI worked across customer discovery, product prioritisation and experience design, bridging customer needs, business priorities and technical considerations to turn the opportunity into practical product solutions."
+            "text": "I was brought in to understand the new market, uncover customer needs and bring those insights into product discussions to help shape the direction."
           }
         ]
       },
       {
         "id": "sec-25e86322",
-        "label": "How I Helped",
+        "label": "Aged-Care Problem Space Disocvery",
         "blocks": [
           {
             "id": "blk-cf9ad020",
@@ -82,24 +66,14 @@
             "caption": ""
           },
           {
-            "id": "blk-8eaa6d27",
-            "type": "heading",
-            "text": "Facilitating Workshops for Customer Discovery and Co-design"
+            "id": "blk-2b70d587",
+            "type": "code",
+            "text": "I led customer discovery to build a deeper understanding of aged-care providers' needs and identify where technology could make a meaningful difference."
           },
           {
             "id": "blk-1fad085e",
             "type": "paragraph",
-            "text": "I designed two customer workshops to understand how aged-care professionals managed their day-to-day work, where they experienced friction and what support they needed. The goal was to map our initial platform capabilities against their actual pain points, then prioritise the opportunities that could deliver the most value and justify further development investment."
-          },
-          {
-            "id": "blk-9118da75",
-            "type": "paragraph",
-            "text": "In the first workshop, I started by exploring participants' existing workflows and the challenges they encountered before introducing a capability prioritisation activity to wrap up the session. This allowed them to reflect on their actual pain points first, then consider which new capabilities would genuinely address their needs, rather than simply reacting to ideas proposed by our team."
-          },
-          {
-            "id": "blk-5e3c63c1",
-            "type": "paragraph",
-            "text": "The second workshop took a more co-design approach through storyboarding activities. I guided participants to conceptualise potential solutions and visualise how their existing, often complex workflows could be simplified. The storyboards also helped me understand their mental models, expectations and the information they considered most important when carrying out their work."
+            "text": "I facilitated two customer discovery workshops with aged-care professionals from different provider organisations, bringing together perspectives from clinical, operational and technical roles. The sessions focused on understanding care teams' day-to-day workflows, uncovering their operational challenges and exploring how well the platform's existing capabilities aligned with their needs and expectations."
           },
           {
             "id": "blk-9f27999f",
@@ -109,7 +83,7 @@
           {
             "id": "blk-c97f0cd4",
             "type": "paragraph",
-            "text": "Across both workshops, three common challenges clearly emerged from recurring feedback shared by participants about their existing workflows and day-to-day experiences."
+            "text": "I then synthesised the feedback to identify recurring patterns across participants' experiences. Three common challenges emerged from their day-to-day workflows:"
           },
           {
             "id": "blk-e4c12e65",
@@ -124,86 +98,110 @@
               {
                 "id": "row-bb6a8fa5",
                 "label": "Fragmented Information",
-                "text": "Participants reported frequently switching between different systems and communication channels to retrieve patient information. \n\nSome also highlighted that records were still maintained on paper, creating fragmented information across their workflows."
+                "text": "Participants frequently switched between different systems and communication channels to retrieve patient information. Some also relied on paper-based records, making information difficult to access in one place."
               },
               {
                 "id": "row-a15717f8",
                 "label": "Inefficient Task Coordination",
-                "text": "Participants described relying heavily on emails and messages to manage handovers. \n\nThey highlighted difficulties tracking task ownership and progress, which could result in duplicated or missed tasks and introduce clinical safety concerns."
+                "text": "Participants relied heavily on emails and messages for task handovers. They also struggled to track task ownership and progress, increasing the risk of duplicated or missed tasks."
               },
               {
                 "id": "row-4e82d979",
                 "label": "Complex Virtual Consultation Coordination",
-                "text": "Participants expressed frustration with coordinating virtual consultations, particularly when multiple stakeholders needed to join the same session. \n\nThey highlighted the difficulty of bringing clinicians, care managers and patients together through existing workflows."
+                "text": "Participants highlighted difficulties coordinating virtual consultations involving multiple stakeholders, particularly when bringing clinicians, care managers and patients together."
               }
             ]
-          },
-          {
-            "id": "blk-e1ba3776",
-            "type": "heading",
-            "text": "Translating Customer Insights into Product Priorities"
-          },
-          {
-            "id": "blk-5db754fe",
-            "type": "paragraph",
-            "text": "I synthesised these findings and played them back to the team to establish a shared understanding of customer needs."
-          },
-          {
-            "id": "blk-47aed27f",
-            "type": "paragraph",
-            "text": "Given the time constraints and the need to focus development efforts, the team and I established 3 key criteria to evaluate each opportunity: customer value, technical feasibility and implementation complexity. These criteria helped us balance what customers needed with what was realistically achievable and worth investing in for the platform."
-          },
-          {
-            "id": "blk-227f86ae",
-            "type": "paragraph",
-            "text": "Thus, we narrowed down the initial 20+ capability ideas to 3 core capabilities that met our prioritisation criteria and defined the focus for the initial product scope:"
           },
           {
             "id": "blk-bb2f96e2",
             "type": "table",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "sec-8e18f96e",
+        "label": "Shaping Product Direction",
+        "blocks": [
+          {
+            "id": "blk-1688c3c4",
+            "type": "paragraph",
+            "text": "Although the workshops revealed several areas where the platform could create value, we had only one month of sprint time remaining. I worked with product, clinical and engineering stakeholders to assess the opportunities against 3 considerations:"
+          },
+          {
+            "id": "blk-3eb96566",
+            "type": "table",
             "items": [
               {
-                "id": "row-db12e5c3",
-                "label": "Clinical Notes Integration",
-                "text": "Challenge - Clinical information was fragmented across different systems and paper records. Clinicians struggled to access a complete and up-to-date view of patient information.\n\nSolution - Introduce centralised clinical notes within the platform. This gives care teams a shared place to document, access and review patient information."
+                "id": "row-fc71b3fa",
+                "label": "Customer Value",
+                "text": "Which opportunities addressed the most important customer needs?"
               },
               {
-                "id": "row-9a7d1bd7",
-                "label": "Task Management System",
-                "text": "Challenge - Task handovers relied heavily on emails and messages. Task ownership and progress were difficult to track, increasing the risk of duplicated or missed tasks.\n\nSolution - Introduce task management within the platform. This provides a centralised view of task assignments, ownership and progress across care teams."
+                "id": "row-2f7617ef",
+                "label": "Technical Feasibility",
+                "text": "What could be supported by the existing platform and technology?"
               },
               {
-                "id": "row-e56ad212",
-                "label": "Multi-party Video Consultations",
-                "text": "Challenge - Coordinating virtual consultations was difficult when multiple stakeholders, including allied health professionals, nurses, patients and family members, needed to join from different locations.\n\nSolution - Introduce multi-party video consultations within the platform. This enables all relevant participants to join the same session and collaborate on patient care."
+                "id": "row-c0515a42",
+                "label": "Implementation Complexity",
+                "text": "Which solutions could be designed and implemented within the remaining timeframe?"
               }
             ]
           },
           {
-            "id": "blk-b0894339",
-            "type": "heading",
-            "text": "Design and deliver implementation-ready solutions"
+            "id": "blk-812360da",
+            "type": "paragraph",
+            "text": "Rather than trying to address every identified need, I helped the team narrow more than 20 opportunities down to 3 priority capabilities, balancing customer value with what could realistically be delivered."
           },
           {
-            "id": "blk-68065f0f",
+            "id": "blk-9e8d6d77",
+            "type": "heading",
+            "text": "From Customer Problems to Product Capabilities"
+          },
+          {
+            "id": "blk-40133703",
+            "type": "paragraph",
+            "text": "The 3 priorities directly addressed the key challenges uncovered during discovery:"
+          },
+          {
+            "id": "blk-21ca0161",
+            "type": "table",
+            "items": [
+              {
+                "id": "row-2c268446",
+                "label": "Clinical Notes Integration",
+                "text": "Addressing fragmented patient information\n\n- Improving access to patient information and clinical documentation."
+              },
+              {
+                "id": "row-d9009590",
+                "label": "Task Management System",
+                "text": "Addressing inefficient task coordination\n\n- Improving task visibility, ownership and follow-up across care teams."
+              },
+              {
+                "id": "row-e633def3",
+                "label": "Multi-Party Video Consultations",
+                "text": "Addressing complex virtual consultation coordination\n\n- Supporting virtual consultations involving multiple healthcare professionals and patients."
+              }
+            ]
+          },
+          {
+            "id": "blk-e8a34ebb",
             "type": "image",
-            "src": "media/works/vhp/vhp-ideation-1795646958337.webp",
+            "src": "media/works/vhp/vhp-cn-1797857893454.webp",
             "caption": ""
           },
           {
-            "id": "blk-b738fa47",
-            "type": "paragraph",
-            "text": "I translated the three agreed capabilities into end-to-end user flows and interface designs. My key design decisions focused on simplifying complex workflows, improving information clarity and reducing the cognitive effort required for users to understand and complete their tasks."
+            "id": "blk-902f422d",
+            "type": "image",
+            "src": "media/works/vhp/vhp-task-1797857897987.png",
+            "caption": ""
           },
           {
-            "id": "blk-44cf7d63",
-            "type": "paragraph",
-            "text": "Clinical safety and edge-case handling were also central to the design process. I used AI-assisted exploration to challenge assumptions and compare alternative design approaches. I then built coded prototypes to communicate complex interactions and help stakeholders align on design decisions."
-          },
-          {
-            "id": "blk-b35e2d41",
-            "type": "paragraph",
-            "text": "To complete the design delivery, I validated the end-to-end workflows with customers to confirm they met user expectations and addressed their needs. I then prepared annotated Figma specifications covering interaction logic, edge cases and implementation requirements, ready for engineering handover."
+            "id": "blk-86bceda2",
+            "type": "image",
+            "src": "media/works/vhp/vhp-mtp-1797857901880.webp",
+            "caption": ""
           }
         ]
       },
@@ -214,86 +212,80 @@
           {
             "id": "blk-cbfb0d77",
             "type": "paragraph",
-            "text": "The solutions didn't come together instantly. Throughout the process, I explored different options, challenged assumptions and weighed trade-offs to work towards the right direction for both customers and the business."
+            "text": "With the product direction established, I moved into designing practical solutions. The main challenges were working through unclear requirements, balancing customer needs with technical constraints and ensuring clinical safety."
           },
           {
-            "id": "blk-dc7179ca",
-            "type": "table",
-            "items": [
-              {
-                "id": "row-4f5d7fc0",
-                "label": "Putting customer needs before product assumptions",
-                "text": "I separated workflow discovery from capability validation during the workshops. This gave participants space to describe their actual challenges before seeing our proposed solutions, helping us avoid leading their feedback and uncover needs we might otherwise have missed."
-              },
-              {
-                "id": "row-28ea6962",
-                "label": "Balancing customer value with technical feasibility",
-                "text": "Not every customer need could fit into the initial scope. I worked with product, clinical and engineering stakeholders to weigh customer value against technical complexity and implementation effort. This helped us prioritise the capabilities that delivered the greatest value while keeping the MVP focused and achievable within a shorter delivery timeframe."
-              },
-              {
-                "id": "row-112078b2",
-                "label": "Using AI to challenge my thinking",
-                "text": "I used AI as a thinking partner to challenge initial requirements, explore alternative approaches and identify potential gaps, user scenarios and edge cases. Rather than accepting its suggestions at face value, I applied my own design judgement to evaluate the options and decide on the final direction."
-              },
-              {
-                "id": "row-6bc30c3d",
-                "label": "Prioritising clarity in clinical workflows",
-                "text": "In clinical environments, ambiguity can lead to confusion and mistakes. I worked with the Clinical Safety Officer to consider how information was presented and how users interacted with critical workflows. For example, I explored different ways to display patient identity and consultation participants during scheduling to make their roles clearer."
-              }
-            ]
+            "id": "blk-6b6e18cc",
+            "type": "heading",
+            "text": "Turning Ambiguity into Tangible Solutions"
+          },
+          {
+            "id": "blk-3bda7328",
+            "type": "paragraph",
+            "text": "Requirements were often unclear, so in the thinking process, I used AI to explore ideas, identify gaps and challenge assumptions. I also built interactive code prototypes rather than relying solely on static designs. This helped stakeholders visualise proposed workflows, provide feedback earlier and speed up design iterations."
+          },
+          {
+            "id": "blk-5a873559",
+            "type": "heading",
+            "text": "Balancing Customer Needs with Technical Feasibility"
+          },
+          {
+            "id": "blk-bbc0afa3",
+            "type": "paragraph",
+            "text": "With only one month of sprint time remaining, not every customer need could be addressed in the initial scope. I worked with product and engineering teams to understand technical constraints and explore simpler approaches that could still address the most important customer needs within the timeframe."
+          },
+          {
+            "id": "blk-9827f0d3",
+            "type": "heading",
+            "text": "Putting Clinical Safety Upfront"
+          },
+          {
+            "id": "blk-bbb9e109",
+            "type": "paragraph",
+            "text": "Clinical safety was another important consideration, particularly when designing consultation scheduling. I worked with the Clinical Safety Officer to review how patient identity and participant information should be presented. We prioritised a structured single-page layout and automatically included the patient in the participant list to keep essential information visible and reduce the risk of omission."
           }
         ]
       },
       {
         "id": "sec-2e3d46c3",
-        "label": "Outcome",
+        "label": "Outcome & Impact",
         "blocks": [
+          {
+            "id": "blk-d6180c67",
+            "type": "image",
+            "src": "media/works/vhp/vhp-result-1797857841477.webp",
+            "caption": ""
+          },
           {
             "id": "blk-2217ef03",
             "type": "paragraph",
-            "text": "In this client engagement, I brought clarity to the problem space, helping the team make informed product decisions that aligned with real market needs. I then delivered designs for 3 key capabilities to support VHP's expansion into the aged-care market."
+            "text": "I delivered end-to-end designs for three priority capabilities, helping Telstra Health move from exploring more than 20 potential features to a focused product direction shaped by customer insights and validated priorities."
           },
           {
             "id": "blk-94fa2221",
             "type": "table",
             "items": [
               {
-                "id": "row-f8025a69",
-                "label": "Multi-party video consultations",
-                "text": "Supporting virtual consultations involving multiple participants."
-              },
-              {
                 "id": "row-2b1860ee",
-                "label": "Clinical notes",
+                "label": "Clinical Notes Integration",
                 "text": "Improving access to patient information and clinical documentation."
               },
               {
                 "id": "row-65ce4c03",
-                "label": "Task management",
+                "label": "Task Management System",
                 "text": "Supporting clearer task coordination and ownership."
+              },
+              {
+                "id": "row-f8025a69",
+                "label": "Multi-party Video Consultations",
+                "text": "Supporting virtual consultations involving multiple participants."
               }
             ]
           },
           {
-            "id": "blk-868d1f8a",
-            "type": "paragraph",
-            "text": ""
-          },
-          {
             "id": "blk-5a346dca",
             "type": "code",
-            "text": "My design deliverables were presented to and validated by customers, helping Telstra Health secure deals to expand its services across aged-care facilities."
-          },
-          {
-            "id": "blk-d6180c67",
-            "type": "image",
-            "src": "media/works/vhp/vhp-solution-1795647574553.webp",
-            "caption": ""
-          },
-          {
-            "id": "blk-9529928b",
-            "type": "paragraph",
-            "text": "The capabilities were released in stages, with implementation considerations shaping the rollout. The work helped establish how VHP could evolve to better support the needs of aged-care providers."
+            "text": "These 3 capabilities are launched on the platform, helping Telstra Health secure partnerships with aged-care providers and expand into the market. The Virtual Health Platform now supports more than 1,200 healthcare providers."
           }
         ]
       }
@@ -324,7 +316,7 @@
           {
             "id": "blk-79c2b065",
             "type": "image",
-            "src": "media/works/telstrahealth/th-hero-1795648436935.webp",
+            "src": "media/works/telstrahealth/th-hero-1795648426510.webp",
             "caption": ""
           }
         ]
