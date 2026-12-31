@@ -592,9 +592,6 @@
 
 
   /* ---------- detail page ---------- */
-  .doc {
-    max-width: var(--container-measure-doc);
-  }
 
   /* text treatment comes from the shared .eyebrow class applied alongside this in JSX */
   .back {
